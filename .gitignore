@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code
+.claude/
+.serena/
+
+# Logs
+logs/
+*.log
+
+# Data and Cache
+data/cache/*.db
+data/raw/*.csv
+
+# Model artifacts (keep structure, ignore large files)
+saved_models/*/*.pkl
+saved_models/*/*.joblib
+saved_models/*/*.png
+!saved_models/.gitkeep
+
+# Results
+results/*.pkl
+results/*.csv
+results/*.png
+!results/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

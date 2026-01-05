@@ -1,0 +1,22 @@
+{
+  "fit_date": "2026-01-06",
+  "training_period": {
+    "start": "2022-07-18",
+    "end": "2026-01-02"
+  },
+  "n_observations": 870,
+  "feature_names": [
+    "vix_zscore",
+    "volume_ratio",
+    "nvo_vs_xlv",
+    "vix_change_5d"
+  ],
+  "convergence": {
+    "n_iterations": 100,
+    "final_log_likelihood": 2090.4517338461073,
+    "aic": -4066.9034676922147,
+    "bic": -3795.099354628243
+  },
+  "fit_time_seconds": 22.600642204284668,
+  "fallback_used": false
+}

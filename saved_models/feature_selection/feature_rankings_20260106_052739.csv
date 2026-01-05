@@ -1,0 +1,7 @@
+feature_name,feature_index,selected,selection_order,auc_contribution,mean_auc_when_added
+vix_zscore,0,True,1.0,0.5736200412676797,0.5736200412676797
+volume_ratio,5,True,2.0,0.012439203685942535,0.5860592449536223
+nvo_vs_xlv,3,True,3.0,0.026459859657507745,0.61251910461113
+vix_change_5d,1,True,4.0,0.14079859312619958,0.7533176977373296
+lly_outperformance,4,False,,,
+xlv_momentum_20d,2,False,,,
